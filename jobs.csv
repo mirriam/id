@@ -370,3 +370,65 @@ To realize the mission as a Fintech Company that can advance the country, Kredit
 
 With various investment options, anyone can now participate safely because Kredit Pintar ensures the security and confidentiality of the data of the giver and the borrower.
 Phone: 021) 50598882",https://id.linkedin.com/jobs/view/senior-product-manager-at-kredit-pintar-4460349828,2027-03-17,
+Tax Specialist,Full-time,Master's Degree,,Area DKI Jakarta,Finance & Accounting,2026-12-10,2027-03-17,"Description Melaksanakan seluruh kewajiban perpajakan perusahaan sesuai regulasi yang berlaku Melakukan verifikasi pajak atas dokumen pembayaran Membuat dan mengelola faktur pajak Menyusun perhitungan, pembayaran, serta pelaporan pajak bulanan dan tahunan Melakukan analisa dan rekonsiliasi data perpajakan Berkoordinasi dengan departemen terkait dalam hal perpajakan Menangani korespondensi dan koordinasi dengan otoritas pajak (SP 2 DK, pemeriksaan, keberatan, banding, dll)Memastikan administrasi perpajakan berjalan secara akurat dan tepat waktu Requirements Pendidikan minimal S 1 (diutamakan Akuntansi / Perpajakan atau relevan)Memiliki pengalaman 1–2 tahun di bidang pajak atau akuntansi Diutamakan memiliki pengalaman di Kantor Konsultan Pajak (KKP) atau KAPMemahami prinsip akuntansi dan perpajakan Memiliki Brevet A & B menjadi nilai tambah Mampu melakukan analisa dan rekonsiliasi data pajak Teliti, detail-oriented, dan memiliki kemampuan problem solving yang baik Komunikatif serta mampu bekerja dalam tim maupun individu Proaktif dan mampu bekerja di bawah tekanan Mampu berbahasa Indonesia dan Inggris.",,https://id.linkedin.com/company/techconnectid,TechConnect,https://media.licdn.com/dms/image/v2/C560BAQEbY5b_hKjFpg/company-logo_200_200/company-logo_200_200/0/1667983353818?e=2147483647&v=beta&t=aAsbQJFnjSaPDVuuQnmsdG07R3Aux-0yA5a5qRK-FCo,,,,https://www.techconnect.co.id/,,"Through the entity and brand appearance called TechConnect, we aim to lead and rule the ultimate technologies behind all its businesses and products, and aspire to be the leading technology company for future business.
+
+TechConnect has grown over hundreds of business entities focused on technology innovation, energy resources and financial tech.
+
+As a trusted and customer oriented company, TechConnect continues to uphold corporate governance, make an opportunity to create meaningful impact to communities, and develop leaders from within. We will always be ready to face the dynamics of change and take on any challenge in order to achieve sustainable growth.",https://id.linkedin.com/jobs/view/tax-specialist-at-techconnect-4451501333,2027-03-17,
+Senior Database Engineer,Full-time,Bachelor's Degree,6 - 10 Years,Cikarang Utara,Research Services,2026-07-25,2027-03-17,"🚀 WE’RE HIRING: SENIOR INFRASTRUCTURE ENGINEER(Oracle / MSSQL & Unix Operations)Are you an experienced Database and Infrastructure Engineer with strong expertise in Oracle, Microsoft SQL Server, and Unix/Linux environments? We are looking for a Senior Infrastructure Engineer to take technical ownership of mission-critical database and platform operations supporting a Singapore data center. In this role, you will act as the technical owner and L 3 escalation authority for Oracle Database, Microsoft SQL Server, and AIX/Linux platforms. You will be responsible for ensuring the stability, security, performance, and scalability of critical IT infrastructure while handling complex technical incidents and mentoring a Junior Engineer.🔹 KEY RESPONSIBILITIES:
+
+• Own end-to-end administration of Oracle and Microsoft SQL Server platforms
+
+• Plan and execute database patching, upgrades, configuration, parameter tuning, capacity planning, and growth forecasting
+
+• Support High Availability (HA) and Disaster Recovery (DR) architectures
+
+• Perform expert-level database performance analysis and troubleshooting, including slow queries, locking/blocking issues, and resource contention
+
+• Work closely with application teams to implement permanent solutions for performance issues
+
+• Design and maintain Oracle RMAN strategies, SQL Server backup policies, retention policies, and restore validation processes
+
+• Lead restore testing, DR exercises, backup Root Cause Analysis (RCA), and preventive actions
+
+• Take ownership of AIX and Linux patching strategies, including risk assessment and rollback planning
+
+• Perform advanced OS troubleshooting involving kernel, filesystem, I/O, and performance issues
+
+• Maintain OS hardening and baseline compliance
+
+• Lead critical P 1/P 2 incidents and problem management activities
+
+• Review and approve high-risk DB/OS changes and maintenance activities
+
+• Mentor Junior Engineers through technical reviews, runbook certification, knowledge transfer, and readiness validation🔹 REQUIREMENTS:
+
+• Bachelor’s degree in Computer Science or a related field
+
+• Minimum 7 years of experience as a Senior DBA, Database Engineer, or Platform Engineer
+
+• Strong hands-on experience with BOTH Oracle Database and Microsoft SQL Server — mandatory
+
+• Proven experience in database performance tuning
+
+• Strong knowledge of backup, restore, and Disaster Recovery (DR) planning
+
+• Experience with AIX and enterprise Linux administration
+
+• Experience supporting mission-critical production environments
+
+• Strong problem-solving and troubleshooting skills
+
+• Good documentation skills
+
+• Strong communication skills and ability to collaborate across borders",,https://www.linkedin.com/company/keron-research-labs,Tap Growth ai,https://media.licdn.com/dms/image/v2/D560BAQHjC_9T8YZD-Q/company-logo_200_200/B56ZjGuunPHAAM-/0/1755680796397/keron_research_labs_logo?e=2147483647&v=beta&t=Qd3Oe8_fTWyLeU7RhBqV5QiTMRmi7BqCjqkE9TRKnIY,Research Services,2022,Privately Held,,,Premium solution for fast growing companies.,https://id.linkedin.com/jobs/view/senior-database-engineer-at-tap-growth-ai-4502102539,2027-03-17,"Rp 18.000.000,00
+ -
+ Rp 23.000.000,00"
+Data Engineer,Full-time,Bachelor's Degree,3 - 5 Years,Jakarta,Information Technology,2026-12-16,2027-03-17,"Responsibilities A. Data Pipelines & Ingestion Build and maintain batch and streaming pipelines into Big Query from the LOS, LMS, CDE, CRM, App, payment and funding partners in Indonesia and the Philippines, using APIs, change data capture, Pub/Sub and file loads. Design pipelines once and configure them by country, so new markets can be added quickly. Orchestrate pipelines with Cloud Composer (Airflow) and other technologies with retries, alerting and clear runbooks. Load historical data from Go High Level and Google Drive as part of the migration. B. Data Modelling & Transformation Build dbt models from raw data to the conformed regional model and domain data products (customer, origination, credit risk, loans, collections, finance). Handle country differences cleanly: currencies, bureau formats (CLIK, AFPI, CIBI, CIC), identity documents, products and time zones. Apply dimensional modelling, SCD 2 history, partitioning and clustering for performance and cost. C. Data Products & Debt Recommendation Engine Build the data pipelines, feature tables and APIs behind the Debt Recommendation Engine: each borrower's loans, interest and fees, repayment priority and projected savings. Build data products for other teams: lead and collections prioritisation lists, Customer Success insights, partner and funder reporting, and management dashboards. Prepare analysis-ready and model-ready tables for credit analysts and data scientists, including point-in-time data for scorecards. D. Document & Unstructured Data Extraction Build pipelines that classify and extract data from PDFs, spreadsheets and images (Document AI, OCR and LLM-based extraction). Run FLIN's bureau parsers (CLIK and AFPI for Indonesia; CIBI and CIC for the Philippines) in production and route low-confidence results to human review. E. Data Quality, Security & Cost Write data quality tests and reconciliation checks; monitor freshness and fix incidents quickly. Handle personal data securely (tokenisation, access controls) in line with Indonesia's Personal Data Protection Law (UU PDP) and the Philippines Data Privacy Act (RA 10173). Track and optimise Big Query and pipeline costs. F. Collaboration & Documentation Work with engineers and with Credit, Operations, Customer Success and Finance teams in both countries to understand data needs and definitions. Document pipelines, data models and data contracts in the catalog. Requirements Bachelor's degree in Computer Science, Information Systems, Engineering, Statistics or a related field. Good command of English (MANDATORY)4–7 years of hands-on data engineering experience at a consumer fintech, or internet company (e-commerce, ride-hailing, marketplace). Strong SQL and Python; hands-on experience with Big Query. Hands-on experience with at least two/ three of: Cloud Storage, Pub/Sub, Dataflow, Datastream, Cloud Composer (Airflow), Cloud Run or Cloud Functions. Built and operated production batch and streaming pipelines, including API and JSON ingestion. Experience with dbt or a similar transformation framework, and with dimensional data modelling. Version control (Git) and good engineering practices (testing, code review, documentation).",https://flin.co.id,https://id.linkedin.com/company/flincompany,FLIN,https://media.licdn.com/dms/image/v2/D560BAQFyXEjIVNQ3ZA/company-logo_200_200/B56ZhejQ20HkAQ-/0/1753932960083/flincompany_logo?e=2147483647&v=beta&t=H4XWzmLZEK42PA2Z80IGVv90TqAK0pISUjwir9eyBDk,,,,https://flin.co.id/,,"FLIN (PT FLIN Consultancy Indonesia) is an Indonesian financial consultancy and Indonesia's first credit wellness platform, supporting salaried employees through every stage of a debt problem, from the first sign of trouble to a full resolution, all in one place.
+
+-Debt Consolidation (secured & unsecured) : combining debts like pinjol, credit cards, paylater, and KTA into one fixed monthly payment.
+-Mediasi Utang (Debt Mediation & Negotiation) : for debt too large to consolidate, we negotiate directly with creditors to ease the borrower's burden.
+
+FLIN works with OJK-licensed lending partners, so funds are disbursed within a regulated financial ecosystem. We're also ISO 27001-certified and registered with KOMDIGI, combining technology with honest, simple guidance to help Indonesians get out of debt for good.
+
+More at www.flin.co.id",https://id.linkedin.com/jobs/view/data-engineer-at-flin-4502354880,2027-03-17,
